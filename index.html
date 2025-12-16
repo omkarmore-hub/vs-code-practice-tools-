@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Text Animator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+        <h1>Text Animator</h1>
+
+        <div class="controls">
+            <div class="control-group">
+                <label for="text-input">Enter Your Text:</label>
+                <textarea id="text-input" rows="3">Animate Me!</textarea>
+            </div>
+
+            <div class="control-group">
+                <label for="animation-select">Choose Animation:</label>
+                <select id="animation-select">
+                    <option value="fade-in">Fade In</option>
+                    <option value="slide-in-up">Slide In Up</option>
+                    <option value="bounce-in">Bounce In</option>
+                    <option value="pulse">Pulse</option>
+                    <option value="typing">Typing Effect</option>
+                </select>
+            </div>
+            
+            <div class="control-group">
+                <label for="color-input">Text Color:</label>
+                <input type="color" id="color-input" value="#333333">
+            </div>
+        </div>
+
+        <button id="apply-button">Animate!</button>
+
+        <div class="output-container">
+            <div id="animated-text-wrapper">
+                <!-- Animated text will be generated here by JavaScript -->
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
